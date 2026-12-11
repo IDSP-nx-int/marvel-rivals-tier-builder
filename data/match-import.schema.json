@@ -1,0 +1,597 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M2.0 match import staging batch v1.0.0",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "match-import-batch"
+    },
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "format": {
+          "const": "tracker-copied-text"
+        },
+        "rawText": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "object",
+          "properties": {
+            "rsBasis": {
+              "enum": [
+                "unknown",
+                "postmatch"
+              ]
+            },
+            "deltaOutcome": {
+              "type": "boolean"
+            },
+            "teamOrder": {
+              "enum": [
+                "unknown",
+                "a-then-b"
+              ]
+            }
+          },
+          "required": [
+            "rsBasis",
+            "deltaOutcome",
+            "teamOrder"
+          ],
+          "additionalProperties": false
+        },
+        "filename": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "format",
+        "rawText",
+        "assumptions"
+      ],
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "required": [
+              "outcome"
+            ],
+            "properties": {
+              "quality": {
+                "properties": {
+                  "errors": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "recordType": {
+                  "const": "scoreboard"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "teamAssignmentBasis"
+              ],
+              "properties": {
+                "players": {
+                  "minItems": 12,
+                  "maxItems": 12
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "players": {
+                  "minItems": 1,
+                  "maxItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "rejected": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "kind",
+    "schemaVersion",
+    "source",
+    "records",
+    "rejected",
+    "warnings"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "record": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "match-record"
+        },
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "recordType": {
+          "enum": [
+            "history",
+            "scoreboard"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "sourceId": {
+              "type": "string"
+            },
+            "startLine": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "rawLines": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "sourceId",
+            "startLine",
+            "rawLines"
+          ],
+          "additionalProperties": false
+        },
+        "matchUid": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "patchId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "season": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mode": {
+          "const": "competitive"
+        },
+        "map": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gameType": {
+          "enum": [
+            null,
+            "Convergence",
+            "Convoy",
+            "Domination"
+          ]
+        },
+        "time": {
+          "type": "object",
+          "properties": {
+            "raw": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "local": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "timezone": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "relative": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "dayLabel": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "raw",
+            "local",
+            "timezone",
+            "relative",
+            "dayLabel"
+          ],
+          "additionalProperties": false
+        },
+        "durationSeconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "a": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "b": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "a",
+                "b"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "players": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "uid": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "team": {
+                "enum": [
+                  null,
+                  "A",
+                  "B"
+                ]
+              },
+              "rankLabels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rs": {
+                "type": "object",
+                "properties": {
+                  "displayed": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "delta": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "basis": {
+                    "enum": [
+                      "unknown",
+                      "postmatch"
+                    ]
+                  },
+                  "before": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "after": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "displayed",
+                  "delta",
+                  "basis",
+                  "before",
+                  "after"
+                ],
+                "additionalProperties": false
+              },
+              "heroUse": {
+                "type": "object",
+                "properties": {
+                  "raw": {
+                    "type": "string"
+                  },
+                  "heroes": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "heroId": {
+                          "type": "string"
+                        },
+                        "role": {
+                          "enum": [
+                            null,
+                            "vanguard",
+                            "duelist",
+                            "strategist"
+                          ]
+                        },
+                        "label": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "heroId",
+                        "role",
+                        "label"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "hiddenCount": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "coverage": {
+                    "enum": [
+                      "listed",
+                      "partial",
+                      "unresolved"
+                    ]
+                  },
+                  "sequenceKnown": {
+                    "const": false
+                  },
+                  "durationsKnown": {
+                    "const": false
+                  }
+                },
+                "required": [
+                  "raw",
+                  "heroes",
+                  "hiddenCount",
+                  "coverage",
+                  "sequenceKnown",
+                  "durationsKnown"
+                ],
+                "additionalProperties": false
+              },
+              "awards": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "MVP",
+                    "SVP"
+                  ]
+                }
+              },
+              "stats": {
+                "type": "object",
+                "properties": {
+                  "kills": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "deaths": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "assists": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "reportedKda": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unlabeledCounts": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  },
+                  "unlabeledTotals": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  },
+                  "unlabeledPerMinute": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  },
+                  "unlabeledPercent": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unlabeledTail": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "kills",
+                  "deaths",
+                  "assists",
+                  "reportedKda"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "name",
+              "uid",
+              "team",
+              "rankLabels",
+              "rs",
+              "heroUse",
+              "awards",
+              "stats"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "compositionTimeline": {
+          "type": "null"
+        },
+        "quality": {
+          "type": "object",
+          "properties": {
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "errors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "warnings",
+            "errors"
+          ],
+          "additionalProperties": false
+        },
+        "outcome": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "enum": [
+                null,
+                "win",
+                "loss"
+              ]
+            },
+            "basis": {
+              "enum": [
+                null,
+                "rs_delta_assumption"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "basis"
+          ],
+          "additionalProperties": false
+        },
+        "teamAssignmentBasis": {
+          "enum": [
+            null,
+            "export_order_user_confirmed"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "schemaVersion",
+        "recordType",
+        "source",
+        "matchUid",
+        "patchId",
+        "season",
+        "mode",
+        "map",
+        "gameType",
+        "time",
+        "durationSeconds",
+        "score",
+        "players",
+        "compositionTimeline",
+        "quality"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
