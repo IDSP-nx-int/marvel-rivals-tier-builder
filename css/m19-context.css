@@ -1,0 +1,12 @@
+/* M1.9.1 isolated additions */
+.mr-pointer-drag,.mr-pointer-drag *{cursor:grabbing!important;user-select:none!important}
+#boards .portrait,#heroPool .portrait{user-select:none;-webkit-user-drag:none}
+#boards .portrait img,#heroPool .portrait img{pointer-events:none;-webkit-user-drag:none}
+#boards .portrait{position:relative}
+#boards .mr-reorder-controls{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;pointer-events:none}
+#boards .mr-reorder-controls button{pointer-events:auto;background:#142d43;color:#e6f3ff;border:1px solid #679ec5;border-radius:4px;font-weight:bold;cursor:pointer;padding:1px 5px}
+#boards .portrait:not(:hover):not(:focus-within) .mr-reorder-controls{opacity:0}
+.mr-fit-heading{margin:12px 0 5px;font-size:.85rem;color:#a7c8de}
+.mr-fit-heading[data-fit=high]{color:#87dbb5}.mr-fit-heading[data-fit=conditional]{color:#d9bc85}
+.mr-fit-list{display:grid;gap:5px}.mr-fit-list .exploit-profile{width:100%;text-align:left}
+.mr-fit-evidence{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.mr-fit-evidence span{font-size:.68rem;background:#1b3042;border-radius:4px;padding:2px 4px;color:#c5dfed}.mr-fit-reason{font-size:.7rem;color:#d2b783;display:block;margin-top:3px}
