@@ -3,7 +3,10 @@ import {MECHANICS,migrateModelToV09,setMechanicRating} from './mechanics.mjs';
 import {validateBandV16Rulepack,analyzeBandV16} from './rank-band-v16.mjs';
 import {ROLE_GUIDANCE,SUBROLE_GUIDANCE,FLEX_DPS_BRIDGE,extraVisibleCaps,flexCoverageSummary} from './role-guidance.mjs';
 import {pendingSubrolesForHero,availableHeroesForCategory} from './catalog.mjs';
-import {validateExploitPack,rankedExploits,roleExploitCandidates} from './exploit-tier.mjs';
+import {validateExploitPack,rankedExploits} from './exploit-tier.mjs';
+import {roleContextFits,FIT_LEVELS} from './exploit-fit.mjs';
+import {bindPointerReorder} from './pointer-reorder.mjs';
+// M1.9.1_CONTEXT_FIT
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -23,7 +26,7 @@ function portrait(hero,{locked=false,pool=false,subroleId=null}={}){
  const index=[...hero.name].reduce((a,c)=>a+c.charCodeAt(0),0)%4;
  const selected=state.selected?.heroId===hero.id&&(pool||state.selected.subroleId===subroleId);
  // The asset path is fixed to the checked-in roster; onerror falls back to initials without external network.
- return `<div class="portrait ${selected?'active':''}" data-hero="${esc(hero.id)}" data-source-subrole="${esc(subroleId||'')}" data-color="${index}" role="button" tabindex="0" draggable="true" title="${esc(hero.name)}"><div class="face"><span>${esc(initials)}</span>${state.availableArt.has(hero.id)?`<img loading="lazy" src="./${esc(hero.portrait)}" alt="" />`:''}</div><span class="hero-label">${esc(hero.name)}</span>${locked?'<span class="mini-lock">🔒</span>':''}</div>`;
+ return `<div class="portrait ${selected?'active':''}" data-hero="${esc(hero.id)}" data-source-subrole="${esc(subroleId||'')}" data-color="${index}" role="button" tabindex="0" draggable="false" title="${esc(hero.name)}"><div class="face"><span>${esc(initials)}</span>${state.availableArt.has(hero.id)?`<img loading="lazy" src="./${esc(hero.portrait)}" alt="" />`:''}</div><span class="hero-label">${esc(hero.name)}</span>${locked?'<span class="mini-lock">🔒</span>':''}${!pool&&state.selected&&state.selected.heroId!==hero.id?`<span class="mr-reorder-controls"><button type="button" data-reorder-placement="before" title="Colocar héroe seleccionado antes" aria-label="Colocar héroe seleccionado antes de ${esc(hero.name)}">‹</button><button type="button" data-reorder-placement="after" title="Colocar héroe seleccionado después" aria-label="Colocar héroe seleccionado después de ${esc(hero.name)}">›</button></span>`:''}</div>`;
 }
 function heroesForCategory(){return availableHeroesForCategory(state.model,state.roster,state.taxonomy,state.category);}
 function pick(heroId,subroleId){
@@ -79,19 +82,21 @@ function renderExploitView(){
  $('#exploitFocusTitle').textContent=`${selected.tier} · ${selected.label}`;
  $('#exploitFocusDescription').textContent=selected.description;
  $('#exploitFocusReason').textContent='Por qué esta banda: '+selected.why;
- const matches=roleExploitCandidates(state.model,state.roster,state.taxonomy,selected);
+ const matches=roleContextFits(state.model,state.roster,state.taxonomy,selected,band,state.fitPack);
  const roleTitles={vanguard:'Vanguard',duelist:'Duelist',strategist:'Strategist'};
- const profileButton=(item)=>{
+ const levelTitles={high:'Alto',medium:'Medio',conditional:'Condicional'};
+ const mechanicNames={'effective-ttk':'Effective TTK','conversion-reliability':'Conversion Reliability','independent-agency':'Independent Agency','counterplay-sensitivity':'Counterplay Sensitivity'};
+ const profileButton=item=>{
   const hero=state.roster.heroes.find(h=>h.id===item.heroId);
-  const sub=item.profiles[0];
   const initials=hero.name.split(/\s+|&/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
   const thumb=state.availableArt.has(hero.id)?`<img loading="lazy" src="./${esc(hero.portrait)}" alt="" />`:'';
-  const badges=item.profiles.map(p=>`${p.subroleLabel} (${p.tier} base)`).join(' · ');
-  return `<button class="exploit-profile" type="button" data-exploit-hero="${esc(item.heroId)}" data-exploit-category="${esc(item.category)}" data-exploit-subrole="${esc(sub.subroleId)}" title="Ver evaluación base de ${esc(item.name)}"><span class="mini-face"><span>${esc(initials)}</span>${thumb}</span><span class="exploit-profile-info"><span class="exploit-profile-name">${esc(item.name)}</span><span class="exploit-profile-meta">${esc(badges)}</span></span></button>`;
+  const chips=item.evidence.map(e=>`<span>${esc(e.kind==='mechanic'?(mechanicNames[e.id]||e.id):capName(e.id))}: ${e.score===null?'?':e.score}/5</span>`).join('');
+  return `<button class="exploit-profile" type="button" data-exploit-hero="${esc(item.heroId)}" data-exploit-category="${esc(item.category)}" data-exploit-subrole="${esc(item.subroleId)}" title="Ver evaluación base de ${esc(item.name)}"><span class="mini-face"><span>${esc(initials)}</span>${thumb}</span><span class="exploit-profile-info"><span class="exploit-profile-name">${esc(item.name)}</span><span class="exploit-profile-meta">${esc(item.subroleLabel)} · ${esc(item.tier)} base</span><span class="mr-fit-evidence">${chips}</span>${item.reasons.length?`<span class="mr-fit-reason">${esc(item.reasons.join(' · '))}</span>`:''}</span></button>`;
  };
+ const grouped=items=>FIT_LEVELS.map(level=>{const entries=items.filter(x=>x.level===level);return `<h5 class="mr-fit-heading" data-fit="${level}">${levelTitles[level]} · ${entries.length}</h5>${entries.length?`<div class="mr-fit-list">${entries.map(profileButton).join('')}</div>`:'<p class="exploit-role-empty">Sin perfiles con evidencia suficiente.</p>'}`;}).join('');
  $('#exploitRolePanels').innerHTML=['vanguard','duelist','strategist'].map(role=>{
-  const entries=matches[role]||[],supported=entries.filter(x=>x.status==='supported'),provisional=entries.filter(x=>x.status==='provisional');
-  return `<section class="exploit-role-panel"><h4>${esc(roleTitles[role])} · ${supported.length} perfiles compatibles confirmados</h4>${supported.length?`<div class="exploit-profile-list">${supported.map(profileButton).join('')}</div>`:'<p class="exploit-role-empty">Sin evidencia bloqueada suficiente para este exploit. No significa Tier D.</p>'}${provisional.length?`<details><summary>${provisional.length} perfil(es) con evidencia provisional</summary><div class="exploit-profile-list">${provisional.map(profileButton).join('')}</div></details>`:''}<p class="exploit-legend">Compatibilidad declarada, no proyección automática de tier. Pulsa un héroe para abrir su evaluación original.</p></section>`;
+  const entries=matches[role],confirmed=entries.filter(x=>!x.provisional),provisional=entries.filter(x=>x.provisional);
+  return `<section class="exploit-role-panel"><h4>${roleTitles[role]} · ${confirmed.length} perfiles bloqueados</h4>${grouped(confirmed)}${provisional.length?`<details><summary>${provisional.length} perfil(es) provisionales</summary>${grouped(provisional)}</details>`:''}<p class="exploit-legend">Encaje hipotético por subrol, no tier de héroe ni probabilidad de victoria. Pulsa un perfil para revisar su evaluación.</p></section>`;
  }).join('');
 }
 function renderRankings(){
@@ -215,29 +220,9 @@ function bindUI(){
  $('#boards').addEventListener('click',e=>{const p=e.target.closest('.portrait');if(p){pick(p.dataset.hero,p.dataset.sourceSubrole);return;}const row=e.target.closest('.tier');if(!row)return;if(!state.selected)return notify('Primero selecciona un héroe del catálogo.');handleTier(state.selected.heroId,row.dataset.targetSubrole,row.dataset.tier);});
  $('#heroPool').addEventListener('click',e=>{const p=e.target.closest('.portrait');if(p)pick(p.dataset.hero,null);});
  $('#heroPool').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const p=e.target.closest('.portrait');if(p){e.preventDefault();pick(p.dataset.hero,null);}}});
- $('#boards').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const p=e.target.closest('.portrait');if(p){e.preventDefault();pick(p.dataset.hero,p.dataset.sourceSubrole);return;}const row=e.target.closest('.tier');if(row&&state.selected){e.preventDefault();handleTier(state.selected.heroId,row.dataset.targetSubrole,row.dataset.tier);}}});
- for(const target of ['#heroPool','#boards'])$(target).addEventListener('dragstart',e=>{
-  const p=e.target.closest('.portrait');if(p){e.dataTransfer.setData('text/plain',p.dataset.hero);e.dataTransfer.effectAllowed='move';}
- });
- // Marcador visual para indicar la posición exacta dentro del tier.
- const clearDragGuides=()=>{$$('#boards .tier.over').forEach(x=>x.classList.remove('over'));$$('#boards .portrait.drop-before, #boards .portrait.drop-after').forEach(x=>x.classList.remove('drop-before','drop-after'));};
- for(const target of ['#heroPool','#boards'])$(target).addEventListener('dragend',clearDragGuides);
- $('#boards').addEventListener('dragover',e=>{
-  const row=e.target.closest('.tier');if(!row)return;
-  e.preventDefault();e.dataTransfer.dropEffect='move';clearDragGuides();row.classList.add('over');
-  const p=e.target.closest('.portrait');
-  if(p){const rect=p.getBoundingClientRect();p.classList.add(e.clientX<rect.left+rect.width/2?'drop-before':'drop-after');}
- });
- $('#boards').addEventListener('dragleave',e=>{if(!e.relatedTarget||!e.currentTarget.contains(e.relatedTarget))clearDragGuides();});
- $('#boards').addEventListener('drop',e=>{
-  const row=e.target.closest('.tier');if(!row)return;e.preventDefault();
-  const id=e.dataTransfer.getData('text/plain');
-  const p=e.target.closest('.portrait');
-  let position={placement:'end'};
-  if(p){const rect=p.getBoundingClientRect();position={relativeToHeroId:p.dataset.hero,placement:e.clientX<rect.left+rect.width/2?'before':'after'};}
-  clearDragGuides();
-  if(id)handleTier(id,row.dataset.targetSubrole,row.dataset.tier,position);
- });
+ $('#boards').addEventListener('keydown',e=>{if(e.target.closest('[data-reorder-placement]'))return;if(e.key==='Enter'||e.key===' '){const p=e.target.closest('.portrait');if(p){e.preventDefault();pick(p.dataset.hero,p.dataset.sourceSubrole);return;}const row=e.target.closest('.tier');if(row&&state.selected){e.preventDefault();handleTier(state.selected.heroId,row.dataset.targetSubrole,row.dataset.tier);}}});
+ bindPointerReorder({boards:$('#boards'),pool:$('#heroPool'),onDrop:handleTier});
+ $('#boards').addEventListener('click',e=>{const b=e.target.closest('[data-reorder-placement]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const p=b.closest('.portrait'),row=b.closest('.tier');if(!state.selected||!p||!row||state.selected.heroId===p.dataset.hero)return;handleTier(state.selected.heroId,row.dataset.targetSubrole,row.dataset.tier,{relativeToHeroId:p.dataset.hero,placement:b.dataset.reorderPlacement});},true);
  $('#editor').addEventListener('click',e=>{
   const sel=state.selected;if(!sel)return;
   const score=e.target.closest('[data-score]');if(score){try{const s=score.dataset.score,kind=s==='na'?'not_applicable':s==='unknown'?'unknown':'rated',n=s==='na'||s==='unknown'?null:Number(s);if(score.dataset.mech)setMechanicRating(state.model,sel.heroId,sel.subroleId,score.dataset.mech,kind,n);else updateRating(state.model,sel.heroId,sel.subroleId,score.dataset.cap,kind,n,state.taxonomy);persist();renderEditor();}catch(x){notify(x.message);}return;}
@@ -285,7 +270,7 @@ function bindUI(){
  $('#cancelModal').onclick=()=>$('#confirmModal').close();
 }
 async function init(){try{
- const [r,t,manifest,bandPack,exploitPack]=await Promise.all([fetch('./data/roster.reference.json').then(x=>{if(!x.ok)throw new Error('roster');return x.json();}),fetch('./data/taxonomy.json').then(x=>{if(!x.ok)throw new Error('taxonomía');return x.json();}),fetch('./assets/heroes/manifest.json').then(x=>x.json()).catch(()=>({heroIds:[]})),fetch('./data/rank-bands.v10.json').then(x=>{if(!x.ok)throw new Error('reglas de bandas');return x.json();}),fetch('./data/exploits.v1.json').then(x=>{if(!x.ok)throw new Error('tiers de exploits');return x.json();})]);const bandErrors=validateBandV16Rulepack(bandPack);if(bandErrors.length)throw new Error('Reglas por banda inválidas: '+bandErrors[0]);const exploitErrors=validateExploitPack(exploitPack,bandPack,t);if(exploitErrors.length)throw new Error('Exploits inválidos: '+exploitErrors[0]);state.exploitPack=exploitPack;state.bandPack=bandPack;state.roster=r;state.taxonomy=t;state.availableArt=new Set(manifest.heroIds||[]);
+ const [r,t,manifest,bandPack,exploitPack,fitPack]=await Promise.all([fetch('./data/roster.reference.json').then(x=>{if(!x.ok)throw new Error('roster');return x.json();}),fetch('./data/taxonomy.json').then(x=>{if(!x.ok)throw new Error('taxonomía');return x.json();}),fetch('./assets/heroes/manifest.json').then(x=>x.json()).catch(()=>({heroIds:[]})),fetch('./data/rank-bands.v10.json').then(x=>{if(!x.ok)throw new Error('reglas de bandas');return x.json();}),fetch('./data/exploits.v1.json').then(x=>{if(!x.ok)throw new Error('tiers de exploits');return x.json();}),fetch('./data/exploit-fit.v1.json').then(x=>{if(!x.ok)throw new Error('encaje de exploits');return x.json();})]);state.fitPack=fitPack;const bandErrors=validateBandV16Rulepack(bandPack);if(bandErrors.length)throw new Error('Reglas por banda inválidas: '+bandErrors[0]);const exploitErrors=validateExploitPack(exploitPack,bandPack,t);if(exploitErrors.length)throw new Error('Exploits inválidos: '+exploitErrors[0]);state.exploitPack=exploitPack;state.bandPack=bandPack;state.roster=r;state.taxonomy=t;state.availableArt=new Set(manifest.heroIds||[]);
  let saved;try{saved=JSON.parse(localStorage.getItem(STORE_KEY));}catch{}
  let candidate=saved?.model,migrationError=null;try{if(candidate)candidate=migrateModelToV09(candidate);}catch(err){migrationError=err.message;}const errors=candidate&&!migrationError?validateModel(candidate,r,t,defaultPatch):migrationError?[migrationError]:[];
  state.model=candidate&&!errors.length?candidate:newModel(defaultPatch);

@@ -1,0 +1,16 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {evaluateContextFit,roleContextFits} from '../js/exploit-fit.mjs';import {dropPosition} from '../js/pointer-reorder.mjs';import {readFileSync} from 'node:fs';
+const cfg=JSON.parse(readFileSync(new URL('../data/exploit-fit.v1.json',import.meta.url)));
+const e={id:'exploit.quick-conversion',requirements:[{anyOf:[{kind:'mechanic',id:'effective-ttk',operator:'min',threshold:4}]},{anyOf:[{kind:'mechanic',id:'conversion-reliability',operator:'min',threshold:4}]}]};const b={environment:{adaptation:2}},high={environment:{adaptation:4}};const r=score=>({state:'rated',score});
+const a=()=>({heroId:'hero.x',subroleId:'subrole.main-dps',tier:'A',locked:true,ratings:{'cap.kill-conversion':r(4),'cap.burst':r(5)},mechanicRatings:{'effective-ttk':r(4),'conversion-reliability':r(4),'counterplay-sensitivity':r(2)}});
+test('core and two supporting signals: high',()=>assert.equal(evaluateContextFit(a(),e,b,cfg).level,'high'));
+test('one support: medium',()=>{const x=a();x.ratings['cap.burst']=r(3);assert.equal(evaluateContextFit(x,e,b,cfg).level,'medium')});
+test('no support: conditional',()=>{const x=a();x.ratings={};assert.equal(evaluateContextFit(x,e,b,cfg).level,'conditional')});
+test('missing core never becomes candidate',()=>{const x=a();delete x.mechanicRatings['effective-ttk'];assert.equal(evaluateContextFit(x,e,b,cfg),null)});
+test('low core never becomes candidate',()=>{const x=a();x.mechanicRatings['effective-ttk']=r(3);assert.equal(evaluateContextFit(x,e,b,cfg),null)});
+test('unknown counterplay caps high',()=>{const x=a();delete x.mechanicRatings['counterplay-sensitivity'];assert.equal(evaluateContextFit(x,e,b,cfg).level,'medium')});
+test('high adaptation and sensitivity lower one level',()=>{const x=a();x.mechanicRatings['counterplay-sensitivity']=r(5);assert.equal(evaluateContextFit(x,e,high,cfg).level,'medium');assert.equal(evaluateContextFit(x,e,b,cfg).level,'high')});
+test('provisional is independent of level',()=>{const x=a();x.locked=false;assert.equal(evaluateContextFit(x,e,b,cfg).provisional,true)});
+test('no mutation',()=>{const x=a(),before=JSON.stringify(x);evaluateContextFit(x,e,b,cfg);assert.equal(JSON.stringify(x),before)});
+test('unknown band fails closed',()=>assert.equal(evaluateContextFit(a(),e,{},cfg),null));
+test('same assignment only, category preserved',()=>{const x=a(),y=a();delete x.mechanicRatings['effective-ttk'];delete y.mechanicRatings['conversion-reliability'];y.subroleId='subrole.off-dps';const roster={heroes:[{id:'hero.x',name:'X',categories:['duelist']}]},tax={subroles:[{id:x.subroleId,category:'duelist'},{id:y.subroleId,category:'duelist'}]};assert.deepEqual(roleContextFits({assignments:[x,y]},roster,tax,e,b,cfg).duelist,[]);assert.equal(roleContextFits({assignments:[a()]},roster,tax,e,b,cfg).duelist.length,1)});
+test('before/after/end and self drop',()=>{assert.deepEqual(dropPosition('a','b',10,0,40),{relativeToHeroId:'b',placement:'before'});assert.deepEqual(dropPosition('a','b',30,0,40),{relativeToHeroId:'b',placement:'after'});assert.deepEqual(dropPosition('a',null,0),{placement:'end'});assert.equal(dropPosition('a','a',0,0,40),null)});
