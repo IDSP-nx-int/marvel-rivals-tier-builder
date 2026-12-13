@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snapshot 6v6 · Tier Framework</title>
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/snapshot.css">
+</head>
+<body class="snap">
+<nav class="rail" aria-label="Proyecto">
+ <a href="./index.html" class="brandlink"><b>MR</b> Tier Framework</a>
+ <a href="./match-history.html">← Historial</a>
+ <span>06 &nbsp; Snapshot 6v6</span>
+</nav>
+<main id="work">
+<header><div><div class="kicker">COMPOSITION ANALYSIS &nbsp; / &nbsp; M2.1.1</div>
+<h1 id="heading">Snapshot 6v6</h1><p id="origin">Abriendo la partida…</p></div>
+<a class="btn outline" href="./snapshot.html">Nuevo escenario</a></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="workspace" hidden>
+ <div class="controls box">
+  <div><div class="kicker">MODELO DE ANÁLISIS</div><b id="model"></b><small id="modelInfo"></small></div>
+  <label>Banda<select id="band"></select></label>
+  <button id="loadModel" class="btn outline">Probar otro JSON</button>
+  <input type="file" id="modelFile" hidden accept=".json">
+  <button id="resetModel" class="btn outline" hidden>Usar modelo local</button>
+ </div>
+ <details id="editor" class="box" open>
+  <summary><span class="kicker">01</span> Selecciones del instante <span id="count"></span></summary>
+  <p id="warning"></p>
+  <div class="toolbar">
+    <button class="btn outline" id="order">1–6 en A y 7–12 en B</button>
+    <button class="btn outline" id="suggest">Usar subroles con perfil único</button>
+    <button class="btn outline" id="clear">Restablecer borrador</button>
+  </div>
+  <div id="board" class="two"></div>
+  <p>El subrol representa tu lectura táctica. Puedes dejarlo pendiente. Las cifras del scoreboard corresponden a la partida completa.</p>
+  <div class="controls">
+   <label>Ronda e instante o etiqueta<input id="moment" maxlength="120" placeholder="R2 · 03:20"></label>
+   <label id="mapLabel">Mapa opcional<input id="map" maxlength="160" placeholder="Sin especificar"></label>
+   <label>Tipo de captura<select id="mode"><option value="scenario">Escenario hipotético</option><option value="confirmed">Verifiqué las 12 selecciones simultáneas</option></select></label>
+  </div>
+  <details><summary>Héroes bloqueados <span id="banCount"></span></summary><div id="bans" class="checks"></div></details>
+  <div class="toolbar">
+   <button class="btn primary" id="run">Analizar el 6v6</button>
+   <button class="btn outline" id="save">Guardar captura local</button>
+   <button class="btn outline" id="export">Exportar captura</button>
+   <button class="btn outline" id="import">Abrir captura JSON</button>
+   <input type="file" id="frameFile" hidden accept=".json">
+  </div>
+  <div id="error" role="alert"></div>
+ </details>
+ <details class="box" id="archive"><summary>Capturas locales <span id="savedCount"></span></summary>
+  <p>El historial y el modelo se guardan aparte. Las capturas incluyen nombres de jugadores. Puedes exportarlas o eliminarlas aquí.</p>
+  <div id="saved"></div>
+ </details>
+ <section id="analysis" hidden>
+  <div id="stamp"></div>
+  <div id="lineups" class="lineup-stack"></div>
+  <div class="box" id="focusPanel">
+   <div class="controls">
+    <label>Jugador en foco<select id="focus"></select></label>
+    <label class="inline"><input type="checkbox" id="sameRole" checked> Mantener rol oficial</label>
+    <button class="btn outline" id="report">Descargar análisis JSON</button>
+   </div>
+   <details><summary>Limitar candidatos a mi pool</summary><p>Sin marcas se consideran todos los héroes evaluados.</p><div id="pool" class="checks"></div></details>
+   <div class="rec-filter"><label>Filtrar sugerencias por subrol <select id="recSubrole"><option value="">Todos los subroles</option></select></label><small>Impacto táctico ordinal /5 · No es probabilidad de victoria. Se muestra el mejor perfil por héroe para el filtro seleccionado.</small></div>
+   <div id="advice"></div>
+   <div class="controls"><label>Simular un cambio<select id="swap"></select></label><button class="btn outline" id="undo">Volver al original</button></div>
+   <div id="simulation"></div>
+  </div>
+  <details class="box diagnostics"><summary>Detalles del análisis · planes, recursos y cruces individuales</summary>
+  <div class="section"><span class="kicker">02</span><h2>Planes y respuestas</h2></div>
+  <div id="directions" class="two"></div>
+  <div class="section"><span class="kicker">03</span><h2>Recursos de cada equipo</h2></div>
+  <div id="teams" class="two"></div>
+  <div class="section"><span class="kicker">04</span><h2>Cruces individuales</h2></div>
+  <div id="duels" class="two"></div>
+  </details>
+  <p>Las señales proceden del JSON seleccionado. Los planes, respuestas y prioridades por banda son hipótesis. No se miden habilidad, alcance, tiempos de recarga ni probabilidad de victoria.</p>
+ </section>
+</div>
+</main><script type="module" src="./js/snapshot-ui.mjs"></script>
+</body></html>
