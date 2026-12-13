@@ -10,3 +10,8 @@
 .mr-fit-heading[data-fit=high]{color:#87dbb5}.mr-fit-heading[data-fit=conditional]{color:#d9bc85}
 .mr-fit-list{display:grid;gap:5px}.mr-fit-list .exploit-profile{width:100%;text-align:left}
 .mr-fit-evidence{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.mr-fit-evidence span{font-size:.68rem;background:#1b3042;border-radius:4px;padding:2px 4px;color:#c5dfed}.mr-fit-reason{font-size:.7rem;color:#d2b783;display:block;margin-top:3px}
+
+/* M2.1 · Sin resultados o catálogo completo: ocupar toda la cuadrícula. */
+#heroPool > p.muted:only-child { grid-column:1 / -1; width:100%; min-width:0; margin:0;
+ padding:12px 6px; font-size:12px; line-height:1.5; color:#b4c8dc; text-wrap:pretty; }
+#heroPool:has(> p.muted:only-child) { grid-template-columns:minmax(0,1fr); }
