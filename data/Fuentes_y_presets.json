@@ -1,0 +1,404 @@
+{
+  "asOf": "2026-12-14",
+  "sources": {
+    "wr": "https://rivalsheroes.com/heroes/tier-list",
+    "editorial": "https://shotcall.gg/hero-shooters/marvel-rivals-tier-list/",
+    "compositions": "https://rivalsheroes.com/team-comps",
+    "patch": "https://www.marvelrivals.com/20261209/41525_1322474.html"
+  },
+  "meta": {
+    "hero.angela|vanguard": {
+      "wr": 52.0,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.captain-america|vanguard": {
+      "wr": 53.6,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.deadpool|vanguard": {
+      "wr": 47.4,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.devil-dinosaur|vanguard": {
+      "wr": 48.4,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.doctor-strange|vanguard": {
+      "wr": 50.5,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.dracula|vanguard": {
+      "wr": 56.5,
+      "editorial": "B",
+      "provisional": true
+    },
+    "hero.emma-frost|vanguard": {
+      "wr": 46.7,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.groot|vanguard": {
+      "wr": 50.7,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.hulk|vanguard": {
+      "wr": 52.7,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.magneto|vanguard": {
+      "wr": 46.1,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.peni-parker|vanguard": {
+      "wr": 53.2,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.rogue|vanguard": {
+      "wr": 50.2,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.the-hood|vanguard": {
+      "wr": 47.8,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.the-thing|vanguard": {
+      "wr": 45.4,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.thor|vanguard": {
+      "wr": 51.5,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.venom|vanguard": {
+      "wr": 50.8,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.black-cat|duelist": {
+      "wr": 46.3,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.black-panther|duelist": {
+      "wr": 48.8,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.black-widow|duelist": {
+      "wr": 47.3,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.blade|duelist": {
+      "wr": 51.8,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.cyclops|duelist": {
+      "wr": 44.3,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.daredevil|duelist": {
+      "wr": 48.7,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.deadpool|duelist": {
+      "wr": 48.9,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.elsa-bloodstone|duelist": {
+      "wr": 46.0,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.gorr-the-god-butcher|duelist": {
+      "wr": 53.9,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.hawkeye|duelist": {
+      "wr": 48.6,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.hela|duelist": {
+      "wr": 51.3,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.human-torch|duelist": {
+      "wr": 51.7,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.iron-fist|duelist": {
+      "wr": 50.2,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.iron-man|duelist": {
+      "wr": 51.4,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.magik|duelist": {
+      "wr": 54.1,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.mister-fantastic|duelist": {
+      "wr": 49.6,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.moon-knight|duelist": {
+      "wr": 47.7,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.namor|duelist": {
+      "wr": 46.1,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.phoenix|duelist": {
+      "wr": 45.4,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.psylocke|duelist": {
+      "wr": 49.0,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.scarlet-witch|duelist": {
+      "wr": 51.9,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.spider-man|duelist": {
+      "wr": 50.3,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.squirrel-girl|duelist": {
+      "wr": 42.9,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.star-lord|duelist": {
+      "wr": 52.9,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.storm|duelist": {
+      "wr": 57.2,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.the-punisher|duelist": {
+      "wr": 48.1,
+      "editorial": "D",
+      "provisional": false
+    },
+    "hero.winter-soldier|duelist": {
+      "wr": 46.5,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.wolverine|duelist": {
+      "wr": 46.7,
+      "editorial": "D",
+      "provisional": false
+    },
+    "hero.adam-warlock|strategist": {
+      "wr": 53.0,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.cloak-dagger|strategist": {
+      "wr": 46.0,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.deadpool|strategist": {
+      "wr": 48.6,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.gambit|strategist": {
+      "wr": 47.5,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.invisible-woman|strategist": {
+      "wr": 47.7,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.jeff-the-land-shark|strategist": {
+      "wr": 48.1,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.jubilee|strategist": {
+      "wr": 51.5,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.loki|strategist": {
+      "wr": 49.4,
+      "editorial": "B",
+      "provisional": false
+    },
+    "hero.luna-snow|strategist": {
+      "wr": 46.6,
+      "editorial": "C",
+      "provisional": false
+    },
+    "hero.mantis|strategist": {
+      "wr": 57.5,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.nightcrawler|strategist": {
+      "wr": 48.3,
+      "editorial": "A",
+      "provisional": false
+    },
+    "hero.rocket-raccoon|strategist": {
+      "wr": 55.9,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.ultron|strategist": {
+      "wr": 57.9,
+      "editorial": "S",
+      "provisional": false
+    },
+    "hero.white-fox|strategist": {
+      "wr": 49.1,
+      "editorial": "C",
+      "provisional": false
+    }
+  },
+  "sets": [
+    {
+      "name": "Dive coordinado",
+      "kind": "Shotcall · alineación publicada",
+      "heroes": [
+        "hulk",
+        "captain-america",
+        "magik",
+        "gorr-the-god-butcher",
+        "ultron",
+        "rocket-raccoon"
+      ],
+      "subs": [
+        "main-tank",
+        "off-tank",
+        "off-dps",
+        "main-dps",
+        "off-support",
+        "main-support"
+      ]
+    },
+    {
+      "name": "Anti-dive",
+      "kind": "Shotcall · alineación publicada",
+      "heroes": [
+        "peni-parker",
+        "doctor-strange",
+        "mister-fantastic",
+        "iron-man",
+        "mantis",
+        "cloak-dagger"
+      ],
+      "subs": [
+        "main-tank",
+        "flex-tank",
+        "flex-dps",
+        "main-dps",
+        "off-support",
+        "main-support"
+      ]
+    },
+    {
+      "name": "Picks fuertes · Diamond",
+      "kind": "RivalsHeroes · mejores WR individuales; no lineup medido",
+      "heroes": [
+        "peni-parker",
+        "dracula",
+        "storm",
+        "magik",
+        "ultron",
+        "rocket-raccoon"
+      ],
+      "subs": [
+        "main-tank",
+        "flex-tank",
+        "main-dps",
+        "off-dps",
+        "off-support",
+        "main-support"
+      ]
+    },
+    {
+      "name": "Poke y control",
+      "kind": "Escenario editorial HSFF",
+      "heroes": [
+        "magneto",
+        "groot",
+        "hela",
+        "phoenix",
+        "invisible-woman",
+        "mantis"
+      ],
+      "subs": [
+        "main-tank",
+        "flex-tank",
+        "main-dps",
+        "flex-dps",
+        "main-support",
+        "off-support"
+      ]
+    },
+    {
+      "name": "Triple DPS",
+      "kind": "Escenario editorial HSFF · 1/3/2",
+      "heroes": [
+        "hulk",
+        "magik",
+        "star-lord",
+        "storm",
+        "rocket-raccoon",
+        "nightcrawler"
+      ],
+      "subs": [
+        "main-tank",
+        "off-dps",
+        "off-dps",
+        "main-dps",
+        "main-support",
+        "off-support"
+      ]
+    }
+  ],
+  "note": "Tiers funcionales y Likert editoriales provisionales; no se atribuyen a las fuentes. 241225 partidas declaradas por RivalsHeroes, todos los rangos. Shotcall Diamond+ combina datos anteriores y ajuste editorial. No se ha calibrado el modelo."
+}

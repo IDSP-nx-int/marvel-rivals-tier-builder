@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Composition-Aware Tier Builder · Marvel Rivals</title>
+<meta name="theme-color" content="#0a1220"/>
+<meta name="description" content="Rankings por subrol, perfiles funcionales, composiciones y análisis de matchups. Herramienta de comunidad independiente."/>
+<link rel="stylesheet" href="./css/style.css"/>
+<link rel="stylesheet" href="./css/m19-context.css"/>
+<link rel="stylesheet" href="./css/match-history.css"/>
+</head><body>
+<div id="shell">
+<aside id="sidebar" class="sidebar">
+  <div class="brand"><div class="brand-icon">MR</div><div><b>Tier Framework</b><small>COMPOSITION-AWARE</small></div></div>
+  <div class="side-caption">ESPACIO DE TRABAJO</div>
+  <nav id="mainNav" aria-label="Navegación principal"><a class="nav" href="./index.html">← Rivals Studio</a>
+    <button data-page="overview" class="nav"><span>00</span> Vista general</button>
+    <button data-page="rankings" class="nav active"><span>01</span> Rankings por subrol</button>
+    <button data-page="composition" class="nav"><span>02</span> Composition Builder</button>
+    <button data-page="matchup" class="nav"><span>03</span> Matchup Analysis</button>
+    <button data-page="rules" class="nav"><span>04</span> Reglas y pendientes</button>
+      <!-- M2.0_MATCH_HISTORY -->
+    <a class="nav mh-link" href="./match-history.html"><span>05</span> Match History Analysis</a>
+    <a class="nav mh-link" href="./snapshot.html"><span>06</span> Snapshot 6v6</a>
+  <!-- HSFF_M229_WORKSPACE -->
+    <a class="nav mh-link" href="./hsff.html"><span>HSFF</span> Análisis funcional 6v6</a>
+  </nav>
+  <div class="sidebar-bottom"><b>MODELO LOCAL</b><p>Sin cuenta, servidor ni sincronización. Exporta JSON para respaldar tu trabajo.</p><small>Framework v1.0 · Contratos v0.8</small></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div><div class="eyebrow">MARVEL RIVALS / TIER FRAMEWORK</div><h1>Composition-Aware Tier Builder</h1></div>
+  <div class="header-actions"><span id="patchBadge" class="chip warn">ROSTER DE REFERENCIA · META SIN EVALUAR</span><button id="importBtn" class="btn outline">Importar JSON</button><button id="exportBtn" class="btn primary">Exportar respaldo ↗</button></div></header>
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <section id="view-overview" class="view" hidden><div class="section-title"><div><h2>Vista general</h2><p>Estado de tus evaluaciones y acceso al framework.</p></div></div><div id="overviewBody"></div></section>
+  <section id="view-rankings" class="view">
+    <div class="section-title"><div><h2>Rankings por subrol</h2><p>Compara Main, Off y Flex simultáneamente. Dentro de cada tier, el orden de izquierda a derecha representa tu preferencia. Arrastra retratos para reordenarlos.</p></div><div class="category-tabs" role="tablist" aria-label="Categoría oficial"><button data-category="vanguard" class="category-tab">Vanguard</button><button data-category="duelist" class="category-tab active">Duelist</button><button data-category="strategist" class="category-tab">Strategist</button></div></div>
+    <p id="roleGuide" class="role-guidance" aria-live="polite"></p>
+    <div class="band-strip" aria-label="Contexto por banda, sin modificar tiers">
+      <div class="band-strip-title"><strong>Contexto para subir de rango</strong><span class="badge none">v1.0 · Hipótesis calibrables</span></div>
+      <label>Banda <select id="bandSelect" class="band-select" aria-label="Banda competitiva"></select></label>
+      <label>Objetivo <select id="bandLens" class="band-select" aria-label="Objetivo de interpretación"></select></label>
+      <div class="band-strip-info"><span id="bandHypothesis">Las bandas describen hipótesis, no rankings alternativos.</span><small>Un único tier list idealizado; no modifica tus posiciones.</small></div>
+    </div>
+    <section class="tier-guide" aria-labelledby="tier-guide-title">
+      <div class="tier-guide-header">
+        <strong id="tier-guide-title">Guía de tiers</strong>
+        <span>Valor relativo por subrol y parche, según tu criterio.</span>
+      </div>
+      <div class="tier-guide-grid" aria-label="Definiciones breves de S a D">
+        <div class="tier-guide-item"><span class="tier-guide-grade S">S</span><span>Dominante / referente</span></div>
+        <div class="tier-guide-item"><span class="tier-guide-grade A">A</span><span>Fuerte / consistente</span></div>
+        <div class="tier-guide-item"><span class="tier-guide-grade B">B</span><span>Viable / contextual</span></div>
+        <div class="tier-guide-item"><span class="tier-guide-grade C">C</span><span>Nicho / ineficiente</span></div>
+        <div class="tier-guide-item"><span class="tier-guide-grade D">D</span><span>Inferior / poco competitivo</span></div>
+      </div>
+      <details class="tier-guide-details">
+        <summary>Ver definiciones completas de S–D y N/A</summary>
+        <div class="tier-guide-expanded">
+          <p><strong>S — Dominante / referente:</strong> entre las mejores alternativas para cumplir ese subrol en el meta evaluado; sobresale por impacto, consistencia o eficiencia.</p>
+          <p><strong>A — Fuerte:</strong> alternativa sólida y competitiva, con buen desempeño en contextos habituales, aunque no define la referencia superior del subrol.</p>
+          <p><strong>B — Viable / contextual:</strong> puede desempeñar correctamente el subrol, especialmente cuando la composición, el mapa o el enfrentamiento favorecen sus herramientas.</p>
+          <p><strong>C — Nicho / ineficiente:</strong> tiene aplicaciones específicas, pero suele requerir mayores concesiones, recursos o condiciones que otras alternativas del mismo subrol.</p>
+          <p><strong>D — Inferior / poco competitivo:</strong> puede cumplir la función técnicamente, pero suele ofrecer menor valor relativo que otras opciones para el mismo trabajo.</p>
+          <p><strong>N/A — No aplicable:</strong> el héroe no se considera candidato para ese subrol; no equivale a D ni a una evaluación pendiente.</p>
+          <p class="tier-guide-context">Los tiers son decisiones del autor, no una puntuación calculada de los Likert. Un héroe puede estar en tiers diferentes en Main, Off y Flex. El orden de izquierda a derecha dentro de cada tier indica preferencia adicional: entre perfiles bloqueados y evaluados, también aporta evidencia secundaria al Priority Engine (20 % frente a 80 % de diferencias entre tiers).</p>
+        </div>
+      </details>
+    </section>
+    <!-- M1.8_EXPLOIT_TIERS: global exploit priority; neither hero tiers nor persisted model change -->
+    <div class="tier-mode-switch" role="group" aria-label="Modo de rankings">
+      <button id="modeBase" type="button" class="btn outline" aria-pressed="true">Tier base · Main / Off / Flex</button>
+      <button id="modeExploits" type="button" class="btn outline" aria-pressed="false">Exploits por banda · Vanguard / Duelist / Strategist</button>
+    </div>
+    <section id="exploitView" class="exploit-view" hidden aria-label="Prioridad hipotética de exploits por banda">
+      <div class="exploit-view-head">
+        <div><h3>Tier de exploits — <span id="exploitBandName"></span></h3>
+          <p>Prioridad global S–D de <strong>estrategias explotables</strong>, no clasificación de héroes. Hipótesis sin validación empírica; editable en el rulepack.</p></div>
+        <span class="badge none">M1.9.1 · Experimental</span>
+      </div>
+      <div id="exploitTierBoard" class="exploit-tier-board" aria-label="Tiers de exploits"></div>
+      <div class="exploit-focus"><div><strong id="exploitFocusTitle"></strong><p id="exploitFocusDescription"></p><p id="exploitFocusReason"></p></div></div>
+      <h3 class="exploit-roles-title">Encaje contextual por rol oficial</h3>
+      <p class="exploit-evidence-warning">Hipótesis de encaje: requisitos esenciales + dos señales complementarias; la adaptación rival puede reducirlo. Alto, Medio y Condicional no cambian el tier manual. Los perfiles sin evidencia esencial suficiente no se muestran. Los perfiles no bloqueados son provisionales.</p>
+      <div id="exploitRolePanels" class="exploit-role-panels" aria-label="Evidencia por Vanguard Duelist y Strategist"></div>
+    </section>
+    <div class="ranking-layout"><div id="boards" class="boards" aria-label="Tres rankings por subrol"></div><aside class="pool panel"><h3>Catálogo de héroes</h3><p>Arrastra al tier correspondiente o selecciona un héroe y pulsa una fila.</p><input id="heroSearch" class="input" type="search" placeholder="Buscar héroe…" aria-label="Buscar héroe"/><div id="heroPool" class="hero-pool"></div><div id="poolInfo" class="pool-info"></div></aside></div>
+    <div id="editor" class="editor panel"><div class="editor-empty">Selecciona un héroe o arrástralo a cualquiera de los tres subroles para abrir la evaluación rápida.</div></div>
+  </section>
+  <section id="view-composition" class="view" hidden><div class="section-title"><div><h2>Composition Builder</h2><p>Seis posiciones flexibles. Las conclusiones usan solamente perfiles que realmente evaluaste.</p></div></div><div class="toolbar"><input id="compTitle" class="input" placeholder="Nombre de composición" aria-label="Nombre de composición"/><button id="exampleComp" class="btn outline">Rellenar ejemplo (sin tier)</button><button id="saveComp" class="btn primary">Guardar composición</button></div><div id="compSlots" class="comp-slots"></div><div class="two-col"><div class="panel" id="compAnalysis"></div><div class="panel" id="savedComps"></div></div></section>
+  <section id="view-matchup" class="view" hidden><div class="section-title"><div><h2>Matchup Analysis</h2><p>Compara rutas ofensivas y posibles respuestas; no calcula porcentajes de victoria.</p></div></div><div class="toolbar matchup-chooser"><label>Equipo A<select id="teamA" class="input"></select></label><label>Equipo B<select id="teamB" class="input"></select></label><button id="analyzeMatchup" class="btn primary">Analizar matchup</button></div><div id="matchupBody" class="panel"></div></section>
+  <section id="view-rules" class="view" hidden><div class="section-title"><div><h2>Reglas y pendientes</h2><p>Metodología, límites y datos de procedencia.</p></div></div><div id="rulesBody"></div></section>
+</main></div>
+<input id="fileInput" type="file" accept=".json,application/json" hidden/>
+<dialog id="confirmModal" class="modal"><div id="confirmBody"></div><div class="modal-actions"><button id="cancelModal" class="btn outline">Volver a revisar</button><button id="approveModal" class="btn primary">Confirmar decisión</button></div></dialog>
+<script type="module" src="./js/app.mjs"></script>
+</body></html>

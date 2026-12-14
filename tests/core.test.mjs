@@ -70,7 +70,7 @@ test('moving to a different tier can append at its end without losing ratings',(
 
 // Regresión M1.2: las definiciones no deben ocultarse detrás de otra vista ni de un filtro de subrol.
 test('rankings shows five tier meanings above the three simultaneous boards',()=>{
- const html=readFileSync(new URL('../index.html',import.meta.url),'utf-8');
+ const html=readFileSync(new URL('../clasico.html',import.meta.url),'utf-8');
  const required=['Dominante / referente','Fuerte / consistente','Viable / contextual','Nicho / ineficiente','Inferior / poco competitivo'];
  assert.ok(required.every(label=>html.includes(label)), 'Falta una definición corta de tier');
  const guide=html.indexOf('class="tier-guide"');
