@@ -1,0 +1,4363 @@
+{
+  "kind": "model",
+  "schemaVersion": "0.9.0",
+  "id": "model.reference.s115.20261214",
+  "patchId": "patch.roster.2026-10-reference",
+  "title": "Referencia S11.5 · Diamond+ editorial",
+  "origin": "reference",
+  "revision": 0,
+  "updatedAt": "2026-12-14T19:00:00Z",
+  "eligibilityOverrides": [],
+  "assignments": [
+    {
+      "id": "assign.mister-fantastic.flex-dps",
+      "heroId": "hero.mister-fantastic",
+      "subroleId": "subrole.flex-dps",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.storm.flex-dps",
+      "heroId": "hero.storm",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magik.flex-dps",
+      "heroId": "hero.magik",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gorr-the-god-butcher.flex-dps",
+      "heroId": "hero.gorr-the-god-butcher",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.star-lord.flex-dps",
+      "heroId": "hero.star-lord",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.daredevil.flex-dps",
+      "heroId": "hero.daredevil",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.winter-soldier.flex-dps",
+      "heroId": "hero.winter-soldier",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.namor.flex-dps",
+      "heroId": "hero.namor",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.phoenix.flex-dps",
+      "heroId": "hero.phoenix",
+      "subroleId": "subrole.flex-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.scarlet-witch.flex-dps",
+      "heroId": "hero.scarlet-witch",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.blade.flex-dps",
+      "heroId": "hero.blade",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.human-torch.flex-dps",
+      "heroId": "hero.human-torch",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-man.flex-dps",
+      "heroId": "hero.iron-man",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hela.flex-dps",
+      "heroId": "hero.hela",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.spider-man.flex-dps",
+      "heroId": "hero.spider-man",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-fist.flex-dps",
+      "heroId": "hero.iron-fist",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.psylocke.flex-dps",
+      "heroId": "hero.psylocke",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.flex-dps",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-panther.flex-dps",
+      "heroId": "hero.black-panther",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-punisher.flex-dps",
+      "heroId": "hero.the-punisher",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.moon-knight.flex-dps",
+      "heroId": "hero.moon-knight",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.wolverine.flex-dps",
+      "heroId": "hero.wolverine",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-cat.flex-dps",
+      "heroId": "hero.black-cat",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.elsa-bloodstone.flex-dps",
+      "heroId": "hero.elsa-bloodstone",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cyclops.flex-dps",
+      "heroId": "hero.cyclops",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.squirrel-girl.flex-dps",
+      "heroId": "hero.squirrel-girl",
+      "subroleId": "subrole.flex-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hawkeye.flex-dps",
+      "heroId": "hero.hawkeye",
+      "subroleId": "subrole.flex-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-widow.flex-dps",
+      "heroId": "hero.black-widow",
+      "subroleId": "subrole.flex-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.anti-dive": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.ultron.flex-support",
+      "heroId": "hero.ultron",
+      "subroleId": "subrole.flex-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.mantis.flex-support",
+      "heroId": "hero.mantis",
+      "subroleId": "subrole.flex-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rocket-raccoon.flex-support",
+      "heroId": "hero.rocket-raccoon",
+      "subroleId": "subrole.flex-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.adam-warlock.flex-support",
+      "heroId": "hero.adam-warlock",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.loki.flex-support",
+      "heroId": "hero.loki",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.nightcrawler.flex-support",
+      "heroId": "hero.nightcrawler",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.invisible-woman.flex-support",
+      "heroId": "hero.invisible-woman",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gambit.flex-support",
+      "heroId": "hero.gambit",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cloak-dagger.flex-support",
+      "heroId": "hero.cloak-dagger",
+      "subroleId": "subrole.flex-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jubilee.flex-support",
+      "heroId": "hero.jubilee",
+      "subroleId": "subrole.flex-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.white-fox.flex-support",
+      "heroId": "hero.white-fox",
+      "subroleId": "subrole.flex-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.flex-support",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.flex-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jeff-the-land-shark.flex-support",
+      "heroId": "hero.jeff-the-land-shark",
+      "subroleId": "subrole.flex-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.luna-snow.flex-support",
+      "heroId": "hero.luna-snow",
+      "subroleId": "subrole.flex-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.dracula.flex-tank",
+      "heroId": "hero.dracula",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.captain-america.flex-tank",
+      "heroId": "hero.captain-america",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.peni-parker.flex-tank",
+      "heroId": "hero.peni-parker",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hulk.flex-tank",
+      "heroId": "hero.hulk",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.angela.flex-tank",
+      "heroId": "hero.angela",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.groot.flex-tank",
+      "heroId": "hero.groot",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.doctor-strange.flex-tank",
+      "heroId": "hero.doctor-strange",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.devil-dinosaur.flex-tank",
+      "heroId": "hero.devil-dinosaur",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-hood.flex-tank",
+      "heroId": "hero.the-hood",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.emma-frost.flex-tank",
+      "heroId": "hero.emma-frost",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magneto.flex-tank",
+      "heroId": "hero.magneto",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-thing.flex-tank",
+      "heroId": "hero.the-thing",
+      "subroleId": "subrole.flex-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.thor.flex-tank",
+      "heroId": "hero.thor",
+      "subroleId": "subrole.flex-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.venom.flex-tank",
+      "heroId": "hero.venom",
+      "subroleId": "subrole.flex-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rogue.flex-tank",
+      "heroId": "hero.rogue",
+      "subroleId": "subrole.flex-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.flex-tank",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.flex-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.peel": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.space-control": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.storm.main-dps",
+      "heroId": "hero.storm",
+      "subroleId": "subrole.main-dps",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gorr-the-god-butcher.main-dps",
+      "heroId": "hero.gorr-the-god-butcher",
+      "subroleId": "subrole.main-dps",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magik.main-dps",
+      "heroId": "hero.magik",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.star-lord.main-dps",
+      "heroId": "hero.star-lord",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.blade.main-dps",
+      "heroId": "hero.blade",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.human-torch.main-dps",
+      "heroId": "hero.human-torch",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-man.main-dps",
+      "heroId": "hero.iron-man",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hela.main-dps",
+      "heroId": "hero.hela",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.mister-fantastic.main-dps",
+      "heroId": "hero.mister-fantastic",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hawkeye.main-dps",
+      "heroId": "hero.hawkeye",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.moon-knight.main-dps",
+      "heroId": "hero.moon-knight",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.phoenix.main-dps",
+      "heroId": "hero.phoenix",
+      "subroleId": "subrole.main-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.scarlet-witch.main-dps",
+      "heroId": "hero.scarlet-witch",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.psylocke.main-dps",
+      "heroId": "hero.psylocke",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.daredevil.main-dps",
+      "heroId": "hero.daredevil",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-punisher.main-dps",
+      "heroId": "hero.the-punisher",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-widow.main-dps",
+      "heroId": "hero.black-widow",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.winter-soldier.main-dps",
+      "heroId": "hero.winter-soldier",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.namor.main-dps",
+      "heroId": "hero.namor",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.elsa-bloodstone.main-dps",
+      "heroId": "hero.elsa-bloodstone",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cyclops.main-dps",
+      "heroId": "hero.cyclops",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.squirrel-girl.main-dps",
+      "heroId": "hero.squirrel-girl",
+      "subroleId": "subrole.main-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.spider-man.main-dps",
+      "heroId": "hero.spider-man",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-fist.main-dps",
+      "heroId": "hero.iron-fist",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.main-dps",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-panther.main-dps",
+      "heroId": "hero.black-panther",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.wolverine.main-dps",
+      "heroId": "hero.wolverine",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-cat.main-dps",
+      "heroId": "hero.black-cat",
+      "subroleId": "subrole.main-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.sustained-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rocket-raccoon.main-support",
+      "heroId": "hero.rocket-raccoon",
+      "subroleId": "subrole.main-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.ultron.main-support",
+      "heroId": "hero.ultron",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jubilee.main-support",
+      "heroId": "hero.jubilee",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.loki.main-support",
+      "heroId": "hero.loki",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.invisible-woman.main-support",
+      "heroId": "hero.invisible-woman",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.luna-snow.main-support",
+      "heroId": "hero.luna-snow",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cloak-dagger.main-support",
+      "heroId": "hero.cloak-dagger",
+      "subroleId": "subrole.main-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.mantis.main-support",
+      "heroId": "hero.mantis",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.adam-warlock.main-support",
+      "heroId": "hero.adam-warlock",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.white-fox.main-support",
+      "heroId": "hero.white-fox",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.nightcrawler.main-support",
+      "heroId": "hero.nightcrawler",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jeff-the-land-shark.main-support",
+      "heroId": "hero.jeff-the-land-shark",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gambit.main-support",
+      "heroId": "hero.gambit",
+      "subroleId": "subrole.main-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.main-support",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.main-support",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.healing": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.peni-parker.main-tank",
+      "heroId": "hero.peni-parker",
+      "subroleId": "subrole.main-tank",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.devil-dinosaur.main-tank",
+      "heroId": "hero.devil-dinosaur",
+      "subroleId": "subrole.main-tank",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.dracula.main-tank",
+      "heroId": "hero.dracula",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hulk.main-tank",
+      "heroId": "hero.hulk",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.groot.main-tank",
+      "heroId": "hero.groot",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.doctor-strange.main-tank",
+      "heroId": "hero.doctor-strange",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.emma-frost.main-tank",
+      "heroId": "hero.emma-frost",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magneto.main-tank",
+      "heroId": "hero.magneto",
+      "subroleId": "subrole.main-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.captain-america.main-tank",
+      "heroId": "hero.captain-america",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.angela.main-tank",
+      "heroId": "hero.angela",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.thor.main-tank",
+      "heroId": "hero.thor",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.venom.main-tank",
+      "heroId": "hero.venom",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rogue.main-tank",
+      "heroId": "hero.rogue",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-hood.main-tank",
+      "heroId": "hero.the-hood",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-thing.main-tank",
+      "heroId": "hero.the-thing",
+      "subroleId": "subrole.main-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.main-tank",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.main-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.space-control": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.mitigation": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magik.off-dps",
+      "heroId": "hero.magik",
+      "subroleId": "subrole.off-dps",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gorr-the-god-butcher.off-dps",
+      "heroId": "hero.gorr-the-god-butcher",
+      "subroleId": "subrole.off-dps",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.storm.off-dps",
+      "heroId": "hero.storm",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.star-lord.off-dps",
+      "heroId": "hero.star-lord",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.human-torch.off-dps",
+      "heroId": "hero.human-torch",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-man.off-dps",
+      "heroId": "hero.iron-man",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.spider-man.off-dps",
+      "heroId": "hero.spider-man",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.psylocke.off-dps",
+      "heroId": "hero.psylocke",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-panther.off-dps",
+      "heroId": "hero.black-panther",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.daredevil.off-dps",
+      "heroId": "hero.daredevil",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-cat.off-dps",
+      "heroId": "hero.black-cat",
+      "subroleId": "subrole.off-dps",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.scarlet-witch.off-dps",
+      "heroId": "hero.scarlet-witch",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.blade.off-dps",
+      "heroId": "hero.blade",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hela.off-dps",
+      "heroId": "hero.hela",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.iron-fist.off-dps",
+      "heroId": "hero.iron-fist",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.mister-fantastic.off-dps",
+      "heroId": "hero.mister-fantastic",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.off-dps",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hawkeye.off-dps",
+      "heroId": "hero.hawkeye",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.moon-knight.off-dps",
+      "heroId": "hero.moon-knight",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.black-widow.off-dps",
+      "heroId": "hero.black-widow",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.wolverine.off-dps",
+      "heroId": "hero.wolverine",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.winter-soldier.off-dps",
+      "heroId": "hero.winter-soldier",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.elsa-bloodstone.off-dps",
+      "heroId": "hero.elsa-bloodstone",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.phoenix.off-dps",
+      "heroId": "hero.phoenix",
+      "subroleId": "subrole.off-dps",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-punisher.off-dps",
+      "heroId": "hero.the-punisher",
+      "subroleId": "subrole.off-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.namor.off-dps",
+      "heroId": "hero.namor",
+      "subroleId": "subrole.off-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cyclops.off-dps",
+      "heroId": "hero.cyclops",
+      "subroleId": "subrole.off-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.squirrel-girl.off-dps",
+      "heroId": "hero.squirrel-girl",
+      "subroleId": "subrole.off-dps",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.kill-conversion": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.ultron.off-support",
+      "heroId": "hero.ultron",
+      "subroleId": "subrole.off-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.mantis.off-support",
+      "heroId": "hero.mantis",
+      "subroleId": "subrole.off-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.nightcrawler.off-support",
+      "heroId": "hero.nightcrawler",
+      "subroleId": "subrole.off-support",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rocket-raccoon.off-support",
+      "heroId": "hero.rocket-raccoon",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.adam-warlock.off-support",
+      "heroId": "hero.adam-warlock",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.loki.off-support",
+      "heroId": "hero.loki",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.white-fox.off-support",
+      "heroId": "hero.white-fox",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.invisible-woman.off-support",
+      "heroId": "hero.invisible-woman",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.gambit.off-support",
+      "heroId": "hero.gambit",
+      "subroleId": "subrole.off-support",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jubilee.off-support",
+      "heroId": "hero.jubilee",
+      "subroleId": "subrole.off-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.off-support",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.off-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.jeff-the-land-shark.off-support",
+      "heroId": "hero.jeff-the-land-shark",
+      "subroleId": "subrole.off-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.luna-snow.off-support",
+      "heroId": "hero.luna-snow",
+      "subroleId": "subrole.off-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.cloak-dagger.off-support",
+      "heroId": "hero.cloak-dagger",
+      "subroleId": "subrole.off-support",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.utility": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.peel": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.mobility-reset": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.captain-america.off-tank",
+      "heroId": "hero.captain-america",
+      "subroleId": "subrole.off-tank",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.hulk.off-tank",
+      "heroId": "hero.hulk",
+      "subroleId": "subrole.off-tank",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.venom.off-tank",
+      "heroId": "hero.venom",
+      "subroleId": "subrole.off-tank",
+      "tier": "S",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.angela.off-tank",
+      "heroId": "hero.angela",
+      "subroleId": "subrole.off-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 5
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.thor.off-tank",
+      "heroId": "hero.thor",
+      "subroleId": "subrole.off-tank",
+      "tier": "A",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 5
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.dracula.off-tank",
+      "heroId": "hero.dracula",
+      "subroleId": "subrole.off-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.rogue.off-tank",
+      "heroId": "hero.rogue",
+      "subroleId": "subrole.off-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.devil-dinosaur.off-tank",
+      "heroId": "hero.devil-dinosaur",
+      "subroleId": "subrole.off-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-hood.off-tank",
+      "heroId": "hero.the-hood",
+      "subroleId": "subrole.off-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.the-thing.off-tank",
+      "heroId": "hero.the-thing",
+      "subroleId": "subrole.off-tank",
+      "tier": "B",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 4
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.peni-parker.off-tank",
+      "heroId": "hero.peni-parker",
+      "subroleId": "subrole.off-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.groot.off-tank",
+      "heroId": "hero.groot",
+      "subroleId": "subrole.off-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.doctor-strange.off-tank",
+      "heroId": "hero.doctor-strange",
+      "subroleId": "subrole.off-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.deadpool.off-tank",
+      "heroId": "hero.deadpool",
+      "subroleId": "subrole.off-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 4
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.emma-frost.off-tank",
+      "heroId": "hero.emma-frost",
+      "subroleId": "subrole.off-tank",
+      "tier": "C",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 3
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    },
+    {
+      "id": "assign.magneto.off-tank",
+      "heroId": "hero.magneto",
+      "subroleId": "subrole.off-tank",
+      "tier": "D",
+      "locked": false,
+      "ratings": {
+        "cap.off-angle-pressure": {
+          "state": "rated",
+          "score": 1
+        },
+        "cap.backline-access": {
+          "state": "rated",
+          "score": 2
+        },
+        "cap.effective-uptime": {
+          "state": "rated",
+          "score": 3
+        }
+      },
+      "mechanicRatings": {},
+      "vulnerabilities": {},
+      "dependencies": {},
+      "authoredBy": "reference"
+    }
+  ]
+}

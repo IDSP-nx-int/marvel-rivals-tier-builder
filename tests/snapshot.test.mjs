@@ -176,7 +176,7 @@ test('21 · una foto nueva incompleta invalida el consejo anterior',()=>{
 });
 test('21 · conexiones de navegación y catálogo de ancho completo',()=>{
   const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-  assert.match(read('index.html'),/snapshot\.html/);assert.match(read('match-history.html'),/snapshot\.html/);
+  assert.match(read('clasico.html'),/snapshot\.html/);assert.match(read('match-history.html'),/snapshot\.html/);
   assert.match(read('js/match-history-ui.mjs'),/refFor\(v\)/);
   assert.match(read('css/m19-context.css'),/grid-column:1 \/ -1/);
   const html=read('snapshot.html'), ids=[...html.matchAll(/ id="([^"]+)"/g)].map(m=>m[1]);
